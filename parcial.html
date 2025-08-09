@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        text-align: center;
+        padding: 20px;
+        margin: 0;
+    }
+
+    h1 {
+        color: #0078d7;
+        margin-bottom: 20px;
+    }
+
+    button {
+        padding: 10px 15px;
+        border: none;
+        background-color: #0078d7;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    button:hover {
+        background-color: #005fa3;
+    }
+
+    input, select, textarea {
+        padding: 10px;
+        width: 250px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        margin: 10px 0;
+        font-size: 14px;
+    }
+
+    .container {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        max-width: 500px;
+        margin: auto;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+</style>
+
+
+</head>
+<body>
+    
+<div class="container">
+  <h2>Menú de Figuras</h2>
+  <p>Elige una opción:</p>
+
+  <button onclick="opcionCuadrado()">1) Cuadrado</button>
+  <button onclick="opcionRectangulo()">2) Rectángulo</button>
+  <button onclick="opcionTriangulo()">3) Triángulo</button>
+  <button onclick="opcionEsfera()">4) Esfera</button>
+  <button onclick="opcionVector()">5) Vector </button>
+
+  <hr>
+  <div id="figura" style="margin:10px 0;"></div>
+  <div id="salida"></div>
+</div>
+
+<script src="script.js"></script>
+
+
+
+
+</body>
+</html>
